@@ -17,7 +17,7 @@ fancy-regex = "0.20"
 url = "2"
 regex = "1"
 ignore = "0.4"
-notify = "8"
+notify = "9"
 serde = { version = "1", features = ["derive"] }
 serde_json = { workspace = true }
 anyhow = "1"
